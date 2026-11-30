@@ -32,6 +32,6 @@
 
 | 활동 | 참여 내용 | 관련 자료 |
 |---|---|---|
-| 알바 교대·근태 관리 앱 | UX/UI 설계 및 프론트엔드 구현 | [팀 조직](https://github.com/parttime-manager) · [Android 앱](https://github.com/parttime-manager/android-app) · [PT 저장소](https://github.com/dkflfkd-cmyk/PT-) |
+| PTManager · 알바 교대·근태 관리 앱 | 사장용 앱 화면 디자인 및 인수인계 노트 프론트엔드 | [프로젝트 소개·팀 역할](https://github.com/parttime-manager) · [직원·사장 Android 앱](https://github.com/parttime-manager/android-app) · [백엔드](https://github.com/parttime-manager/backend) · [PT 관련 저장소](https://github.com/dkflfkd-cmyk/PT-) |
 | 머신러닝 논문 스터디 | 논문 학습 및 스터디 참여 | [스터디 저장소](https://github.com/SH4316/machine-learning-thesis-study) |
 | DCC 2025 | 예선 참가, 이후 2026년 재도전해 본선 진출·장려상 수상 | [2026년 프로젝트](https://github.com/chan-nk/chan-nk/blob/main/projects/dcc.md) |
