@@ -1,4 +1,4 @@
-# 한글 폰트 자동 생성 AI 서비스
+# Fontify · 한글 폰트 자동 생성 AI 서비스
 
 [프로필로 돌아가기](../README.md)
 
@@ -62,6 +62,9 @@
 
 입력 대표 글자에 포함된 자소와 획 구조에 따라 출력 품질이 달라질 수 있습니다. 획 끊김이나 받침 잘림 등 개별 글리프의 품질을 확인하는 작업이 필요합니다.
 
-## 관련 코드
+## 프로젝트 소개와 관련 코드
 
-[MX-Font·손글씨 팀 저장소](https://github.com/TUK-Fontify/mxfont-handwriting)
+- [Fontify 팀 소개·시스템 구성](https://github.com/TUK-Fontify)
+- [MX-Font·손글씨 팀 저장소](https://github.com/TUK-Fontify/mxfont-handwriting)
+- [팀 프론트엔드 저장소](https://github.com/TUK-Fontify/Frontend)
+- [팀 백엔드 저장소](https://github.com/TUK-Fontify/backend)
