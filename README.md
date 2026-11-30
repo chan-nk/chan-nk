@@ -14,12 +14,12 @@
 
 [문제 해결 과정과 평가 조건](https://github.com/chan-nk/chan-nk/blob/main/projects/dcc.md)
 
-### 한글 폰트 자동 생성 AI 서비스 · 졸업작품
+### Fontify · 한글 폰트 자동 생성 AI 서비스 · 졸업작품
 
 - 상용 한글 폰트 **2,060종**과의 유사도 검사, MX-Font 글리프 확장, TTF 제작을 담당했습니다.
 - 대표 **14자**를 한글 **2,780자**로 확장하고, 문서에서 사용할 수 있도록 문자 코드 연결과 크기·위치·간격을 보정했습니다.
 
-[구현 과정](https://github.com/chan-nk/chan-nk/blob/main/projects/font.md) · [팀 저장소](https://github.com/TUK-Fontify/mxfont-handwriting)
+[구현 과정](https://github.com/chan-nk/chan-nk/blob/main/projects/font.md) · [Fontify 프로젝트 소개](https://github.com/TUK-Fontify) · [MX-Font·손글씨 코드](https://github.com/TUK-Fontify/mxfont-handwriting)
 
 ### 시흥링크 · 지역 정보 웹서비스
 
